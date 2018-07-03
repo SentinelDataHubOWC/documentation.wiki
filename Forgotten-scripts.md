@@ -26,4 +26,10 @@ Collection of temporary script without a location
             onLangSpa() {
                 this.TranslateComponent('es');
             }
+
+
+            TranslateComponent(lan) {
+                this.componentLanguage = lan;
+                this.OnReadyTranslateValues();
+            }
 ```
