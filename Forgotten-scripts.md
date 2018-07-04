@@ -32,4 +32,9 @@ Collection of temporary script without a location
                 this.componentLanguage = lan;
                 this.OnReadyTranslateValues();
             }
+
+                <!-- Logout Button -->
+                <paper-button class="log-button" raised on-click="tryLogout">{{logout}}</paper-button>
+
+
 ```
